@@ -16,7 +16,7 @@ export default function Navbar() {
         } else {
             document.body.classList.remove("max-md:overflow-hidden");
         }
-    }, [openMobileMenu]);
+    },[openMobileMenu]);
 
     return (
         <nav className={`flex items-center justify-between fixed z-50 top-0 w-full px-6 md:px-16 lg:px-24 xl:px-32 py-4 ${openMobileMenu ? '' : 'backdrop-blur'}`}>
