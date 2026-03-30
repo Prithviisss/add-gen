@@ -13,6 +13,10 @@ export const navLinks = [
     },
     {
         name: "Plans",
-        href: "/plans",
+        href: "/#plans",
+    },
+    {
+        name: "Dashboard",
+        href: "/dashboard",
     }
 ];
